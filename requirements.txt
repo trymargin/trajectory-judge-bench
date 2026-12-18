@@ -1,0 +1,2 @@
+pyarrow>=15   # reads the dataset's parquet shards; the runner itself is standard library
+pytest        # tests only
